@@ -1,11 +1,11 @@
 name: 问题反馈
-description: 报告 OpenAhoy 使用问题，请勿提交秘密或用户数据。
+description: 报告 Jiusera 或其 OpenAhoy 模块的使用问题，请勿提交秘密或用户数据。
 title: "[Bug] "
 body:
   - type: input
     id: version
     attributes:
-      label: OpenAhoy 版本
+      label: Jiusera 版本
     validations:
       required: true
   - type: dropdown

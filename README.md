@@ -1,10 +1,10 @@
-# OpenAhoy Feedback
+# Jiusera Feedback
 
-This is the public issue tracker for OpenAhoy. Anyone with a GitHub account may submit a bug report or feature request. Access to the private source and distribution repositories is not required.
+This is the public issue tracker for Jiusera, including its OpenAhoy platform operations module. Anyone with a GitHub account may submit a bug report or feature request. Access to the private source and distribution repositories is not required.
 
 ## 报告问题
 
-请说明 OpenAhoy 版本、操作系统、涉及的平台、复现步骤、预期和实际结果。使用插件内的反馈预览时，请在发送前检查脱敏后的最终内容。
+请说明 Jiusera 插件或 App 版本、操作系统、涉及的平台、复现步骤、预期和实际结果。使用插件内的反馈预览时，请在发送前检查脱敏后的最终内容。
 
 **不要上传** AppSecret、token、cookie、密码、验证码、账号 ID、完整绝对路径、文章正文、私有图片、原始响应或原始日志。截图也请先检查。
 
